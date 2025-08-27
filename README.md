@@ -64,7 +64,7 @@ To build this system, the following technologies are implied by the patent:
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/Krishkevin12/MEDIKIOSK-Smart-AI-Powered-Medication-Dispenser.git](https://github.com/Krishkevin12/MEDIKIOSK-Smart-AI-Powered-Medication-Dispenser.git)
+    git clone https://github.com/Krishkevin12/MEDIKIOSK-Smart-AI-Powered-Medication-Dispenser.git
     cd medikiosk
     ```
 2.  **Install backend dependencies:**
