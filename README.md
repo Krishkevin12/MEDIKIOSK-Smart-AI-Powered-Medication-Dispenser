@@ -64,7 +64,7 @@ To build this system, the following technologies are implied by the patent:
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/medikiosk.git](https://github.com/your-username/medikiosk.git)
+    git clone [https://github.com/Krishkevin12/MEDIKIOSK-Smart-AI-Powered-Medication-Dispenser.git](https://github.com/Krishkevin12/MEDIKIOSK-Smart-AI-Powered-Medication-Dispenser.git)
     cd medikiosk
     ```
 2.  **Install backend dependencies:**
@@ -87,15 +87,6 @@ To build this system, the following technologies are implied by the patent:
 4.  Confirm the detected medication and dosage.
 5.  Collect the dispensed medication from the tray.
 
-## 🤝 Contributing
-
-Contributions to this project are welcome! Please fork the repository, create a new branch for your feature, and submit a pull request.
-
-1.  Fork the Project
-2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4.  Push to the Branch (`git push origin feature/AmazingFeature`)
-5.  Open a Pull Request
 
 ## 📄 License
 
